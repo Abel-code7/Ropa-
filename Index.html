@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Moda Style - Tienda de Ropa</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, Helvetica, sans-serif;
+            background:#f4f4f4;
+        }
+
+        header{
+            background:#000;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav{
+            background:#222;
+            text-align:center;
+            padding:10px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:#ff4081;
+        }
+
+        h2{
+            text-align:center;
+            margin-top:40px;
+        }
+
+        .productos{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:20px;
+            padding:20px;
+        }
+
+        .card{
+            background:white;
+            width:250px;
+            border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+            overflow:hidden;
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:scale(1.05);
+        }
+
+        .card img{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+        }
+
+        .card h3{
+            margin:10px;
+        }
+
+        .precio{
+            color:#ff4081;
+            font-weight:bold;
+            margin:10px;
+        }
+
+        .btn{
+            display:block;
+            text-align:center;
+            background:#000;
+            color:white;
+            padding:10px;
+            text-decoration:none;
+        }
+
+        .btn:hover{
+            background:#ff4081;
+        }
+
+        footer{
+            background:#000;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+
+        .whatsapp{
+            position:fixed;
+            bottom:20px;
+            right:20px;
+            background:#25D366;
+            color:white;
+            padding:15px;
+            border-radius:50%;
+            font-size:20px;
+            text-decoration:none;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Moda Style</h1>
+    <p>Ropa para Adultos y Niños</p>
+</header>
+
+<nav>
+    <a href="#adultos">Adultos</a>
+    <a href="#niños">Niños</a>
+</nav>
+
+<h2 id="adultos">Ropa para Adultos</h2>
+
+<div class="productos">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab" alt="Polo Hombre">
+        <h3>Polo Casual Hombre</h3>
+        <p class="precio">S/ 49.90</p>
+        <a href="#" class="btn">Comprar</a>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d" alt="Vestido Mujer">
+        <h3>Vestido Elegante</h3>
+        <p class="precio">S/ 89.90</p>
+        <a href="#" class="btn">Comprar</a>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1516826957135-700dedea698c" alt="Chaqueta">
+        <h3>Chaqueta Moderna</h3>
+        <p class="precio">S/ 120.00</p>
+        <a href="#" class="btn">Comprar</a>
+    </div>
+
+</div>
+
+<h2 id="niños">Ropa para Niños</h2>
+
+<div class="productos">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9" alt="Ropa Niño">
+        <h3>Conjunto Niño</h3>
+        <p class="precio">S/ 39.90</p>
+        <a href="#" class="btn">Comprar</a>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b" alt="Ropa Niña">
+        <h3>Vestido Niña</h3>
+        <p class="precio">S/ 45.00</p>
+        <a href="#" class="btn">Comprar</a>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38" alt="Pijama Niño">
+        <h3>Pijama Infantil</h3>
+        <p class="precio">S/ 35.00</p>
+        <a href="#" class="btn">Comprar</a>
+    </div>
+
+</div>
+
+<a href="https://wa.me/51999999999" class="whatsapp">💬</a>
+
+<footer>
+    <p>© 2026 Moda Style - Todos los derechos reservados</p>
+</footer>
+
+</body>
+  </html>
